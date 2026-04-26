@@ -9,11 +9,11 @@ This repo is a Claude Code plugin. It extends `claude-code-hermit` (core v1.0.18
 Install flow for target projects:
 
 ```
-claude plugin marketplace add gtapps/claude-code-hermit
+claude plugin marketplace add oraldo666/claude-code-hermit
 claude plugin install claude-code-hermit@claude-code-hermit --scope project
 /claude-code-hermit:hatch
 
-claude plugin marketplace add gtapps/claude-code-dev-hermit
+claude plugin marketplace add oraldo666/claude-code-dev-hermit
 claude plugin install claude-code-dev-hermit@claude-code-dev-hermit --scope project
 /claude-code-dev-hermit:hatch
 ```

@@ -2,7 +2,7 @@
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="MIT License" /></a>
   <a href="https://code.claude.com/docs/en/plugins"><img src="https://img.shields.io/badge/Claude%20Code-plugin-orange.svg" alt="Claude Code Plugin" /></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-0.1.8-green.svg" alt="Version 0.1.8" /></a>
-  <a href="https://github.com/gtapps/claude-code-hermit"><img src="https://img.shields.io/badge/requires-claude--code--hermit%20v1.0.18%2B-blue.svg" alt="Requires claude-code-hermit v1.0.18+" /></a>
+  <a href="https://github.com/oraldo666/claude-code-hermit"><img src="https://img.shields.io/badge/requires-claude--code--hermit%20v1.0.18%2B-blue.svg" alt="Requires claude-code-hermit v1.0.18+" /></a>
   <img src="https://img.shields.io/badge/Claude-Pro%20%7C%20Max-blueviolet.svg" alt="Claude Pro/Max Compatible" />
   <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome" />
 </p>
@@ -15,17 +15,17 @@ Your hermit already knows how to manage sessions, learn from its work, and keep 
 
 ## Requires
 
-- [claude-code-hermit](https://github.com/gtapps/claude-code-hermit) v1.0.18+ (installed and hatched)
+- [claude-code-hermit](https://github.com/oraldo666/claude-code-hermit) v1.0.18+ (installed and hatched)
 
 ## Install
 
 ```bash
 # Install core first (skip if already done)
-claude plugin marketplace add gtapps/claude-code-hermit
+claude plugin marketplace add oraldo666/claude-code-hermit
 claude plugin install claude-code-hermit@claude-code-hermit --scope project
 
 # Then install the dev plugin
-claude plugin marketplace add gtapps/claude-code-dev-hermit
+claude plugin marketplace add oraldo666/claude-code-dev-hermit
 claude plugin install claude-code-dev-hermit@claude-code-dev-hermit --scope project
 
 # Initialize
@@ -110,12 +110,12 @@ We'd love your help. Bug fixes, new skills, better docs — all welcome.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for design constraints, local dev setup, and PR workflow.
 
-- [Open an issue](https://github.com/gtapps/claude-code-dev-hermit/issues) — bugs, feature ideas, questions
-- [Start a discussion](https://github.com/gtapps/claude-code-dev-hermit/discussions) — broader topics, show & tell, hermit customization ideas
+- [Open an issue](https://github.com/oraldo666/claude-code-dev-hermit/issues) — bugs, feature ideas, questions
+- [Start a discussion](https://github.com/oraldo666/claude-code-dev-hermit/discussions) — broader topics, show & tell, hermit customization ideas
 
 ## Credits
 
-- **[claude-code-hermit](https://github.com/gtapps/claude-code-hermit)** — The core plugin this extends
+- **[claude-code-hermit](https://github.com/oraldo666/claude-code-hermit)** — The core plugin this extends
 - **[Claude Code plugins](https://github.com/anthropics/claude-code)** — The plugin platform that makes this possible
 
 ## License

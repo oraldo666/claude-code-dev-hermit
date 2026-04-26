@@ -1,6 +1,6 @@
 # Contributing to claude-code-dev-hermit
 
-Thanks for wanting to contribute! This plugin extends [claude-code-hermit](https://github.com/gtapps/claude-code-hermit) with dev workflow capabilities. Whether it's a bug fix, a new skill idea, or better docs — we appreciate it.
+Thanks for wanting to contribute! This plugin extends [claude-code-hermit](https://github.com/oraldo666/claude-code-hermit) with dev workflow capabilities. Whether it's a bug fix, a new skill idea, or better docs — we appreciate it.
 
 ## Design Constraints
 
@@ -28,7 +28,7 @@ Then run `/claude-code-dev-hermit:hatch` to activate. Edits to skills, hooks, an
 ### Prerequisites
 
 - [Claude Code](https://code.claude.com) v2.1.80+
-- [claude-code-hermit](https://github.com/gtapps/claude-code-hermit) v1.0.16+ (core must be installed in the target project)
+- [claude-code-hermit](https://github.com/oraldo666/claude-code-hermit) v1.0.16+ (core must be installed in the target project)
 - Node.js 24+
 
 ## Testing
@@ -65,7 +65,7 @@ docs/             — user-facing documentation
 - **Hook improvements** that make git safety smarter without being annoying
 - **Bug fixes** with a test case that reproduces the issue
 - **Doc improvements** — clearer explanations, missing examples, typo fixes
-- **Ideas** — open an [issue](https://github.com/gtapps/claude-code-dev-hermit/issues) to discuss before building something big
+- **Ideas** — open an [issue](https://github.com/oraldo666/claude-code-dev-hermit/issues) to discuss before building something big
 
 ## What to Avoid
 

@@ -3,7 +3,7 @@
 ## Prerequisites
 
 - [Claude Code](https://code.claude.com) v2.1.80+
-- [claude-code-hermit](https://github.com/gtapps/claude-code-hermit) v1.0.16+ (installed and hatched)
+- [claude-code-hermit](https://github.com/oraldo666/claude-code-hermit) v1.0.16+ (installed and hatched)
 - Node.js 24+ (for the git-push-guard hook at strict profile)
 
 ---
@@ -11,7 +11,7 @@
 ## Setup
 
 ```bash
-claude plugin marketplace add gtapps/claude-code-dev-hermit
+claude plugin marketplace add oraldo666/claude-code-dev-hermit
 claude plugin install claude-code-dev-hermit@claude-code-dev-hermit --scope project
 /claude-code-dev-hermit:hatch
 ```
